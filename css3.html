@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Css menu styling</title>
+		<style>
+			* {
+				padding: 0;
+				margin: 0;
+				box-sizing: border-box;
+			}
+			#container {
+				background-color: rgb(136, 136, 175);
+				max-width: 400px;
+				margin: 30px auto;
+				padding: 20px;
+			}
+			.form-wrap {
+				background-color: white;
+				border: 2px solid black;
+				padding: 15px 25px;
+			}
+			.form-wrap h1,
+			.form-wrap p {
+				text-align: center;
+			}
+			.form-wrap input {
+				width: 100%;
+				padding: 5px;
+			}
+			.form-group {
+				text-align: justify;
+			}
+			label {
+				display: block;
+			}
+			.form-wrap .btn {
+				background-color: green;
+				border-radius: 5px;
+				width: 100%;
+				margin-top: 15px;
+				padding: 10px;
+				color: white;
+				display: block;
+			}
+			.form-wrap .btn:hover {
+				background-color: coral;
+				cursor: pointer;
+			}
+			.bottom-text {
+				margin-bottom: 15px;
+			}
+			.bottom-text a {
+				text-decoration-line: none;
+			}
+			footer {
+				text-align: center;
+				margin: 10px;
+			}
+			footer a {
+				text-decoration-line: none;
+				color: green;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="container">
+			<div class="form-wrap">
+				<h1>Sign Up</h1>
+				<p>It&apos;s free and only takes a minute</p>
+
+				<form>
+					<div class="form-group">
+						<label for="firstname">First Name</label>
+						<input type="text" name="firstname" id="firstname" />
+					</div>
+
+					<div class="form-group">
+						<label for="lastname">Last Name</label>
+						<input type="text" name="lastname" id="lastname" />
+					</div>
+
+					<div class="form-group">
+						<label for="email">Email</label>
+						<input type="email" name="email" id="email" />
+					</div>
+
+					<div class="form-group">
+						<label for="password">Password</label>
+						<input type="password" name="password" id="password" />
+					</div>
+
+					<div class="form-group">
+						<label for="confirmpassword">Confirm Password</label>
+						<input
+							type="confirmpassword"
+							name="confirmpassword"
+							id="confirmpassword"
+						/>
+					</div>
+
+					<button type="submit" class="btn">Sign Up</button>
+
+					<p class="bottom-text">
+						By Clicking the Sign Up button, you agree to our
+						<a href="#">terms&amp;conditions</a> and
+						<a href="#">PrivacyPolicy</a>
+					</p>
+				</form>
+			</div>
+			<footer>
+				<p>Already have an account?<a href="#">Login Here</a></p>
+			</footer>
+		</div>
+	</body>
+</html>
